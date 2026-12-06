@@ -5,6 +5,10 @@ HISTORICO_REMOVIDO.md
 # Entregas compactadas
 Entregas/
 *.zip
+*.pdf
+*.csv
+*.txt
+*.pptx
 
 # Segredos/tokens locais
 .env

@@ -102,3 +102,28 @@ Com nota máxima em tudo: `((1+1)/2)×3 + 7 = 3 + 7 = 10`.
 A pontuação é **individual**: a entrega pertence ao grupo, mas a nota de cada aluno considera sua participação comprovada no projeto (commits, Pull Requests, revisões e demais evidências rastreáveis no repositório), não apenas o resultado entregue pelo grupo como um todo.
 
 ---
+
+## 🧮 Memória de Cálculo da Nota (P2)
+
+A nota da P2 (0 a 10) é composta por quatro exercícios (Ex4 a Ex6 tratados em conjunto) mais a contribuição individual no GitHub:
+
+| Componente | O que é | Pontuação máxima |
+|---|---|---:|
+| **Ex4** | Testes com Usuários (Semana 5) | — |
+| **Ex5** | Refinamento (Semana 6) | — |
+| **Ex6** | Ajustes (Semana 7) | — |
+| **Ex4 + Ex5 + Ex6** | Soma dos três exercícios acima (cada um lançado em escala 0–1) | 3 pontos |
+| **Ex7** | Apresentação Final (Semana 8) — combina a avaliação ao vivo feita pelo professor na apresentação oral com o material escrito entregue no AVA, já lançado em escala 0–3 | 3 pontos |
+| **GitHub individual** | Participação comprovada no repositório (commits, Pull Requests, revisões) | 4 pontos |
+
+**Fórmula:**
+
+```
+P2 = ((Ex4 + Ex5 + Ex6) / 3) × 3 + Ex7 + GitHub_individual
+```
+
+Com nota máxima em tudo: `((1+1+1)/3)×3 + 3 + 4 = 3 + 3 + 4 = 10`.
+
+Ex4, Ex5 e Ex6 são lançados a partir da entrega no AVA de cada grupo (não do repositório GitHub). O Ex7 é a única nota que depende de duas fontes: a planilha de validação da apresentação ao vivo preenchida pelo professor (critérios de MER, Back-End, Front-End e Protótipo Funcional, além de participação e itens extras) e o material escrito (slides/PDF) entregue no AVA — a liberação do Ex7 depende da apresentação ao vivo já ter sido validada pelo professor. O GitHub individual é apurado separadamente, da mesma forma que no Ex3 da P1.
+
+---
